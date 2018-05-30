@@ -15,5 +15,4 @@
 * ProgressBar
 * SLider
 * SpriteButton
-* Theme
 * Widget
