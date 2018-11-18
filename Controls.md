@@ -22,7 +22,7 @@ not implemented
 A control which displays an image.
 
 # Input Box
-A box for inputting text
+A box for inputting and editing a single line of text.
 
 # Label
 A piece of descriptive text.
@@ -31,10 +31,11 @@ A piece of descriptive text.
 A horizontal options box, controlled with left and right buttons.
 
 # Progress Bar
-A rectangle which will display progress
+A rectangle which will display progress as a percent.
 
 # Slider
-A control which can be slid to produce a value between 1 and 100
+A control which can be dragged to produce a value between 1 and 100
 
 # Sprite Button
 A push button using a custom sprite.
+When a custom sprite is provided, the button will take the size of the texture.
