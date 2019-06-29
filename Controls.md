@@ -11,6 +11,7 @@
 
 # Button
 A simple press button.
+TIP: if creating buttons dynamically (i.e. for a list of things pulled from a file), set the ID of all static controls to a negative number (below 0, but not -1) and then just set the rest of the buttons to the corresponding position in the list. ex: `for ... menu.addButton(list[i], i);`
 
 # Check Box
 A toggle box.
