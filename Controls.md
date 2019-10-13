@@ -3,7 +3,7 @@
 * [*Combobox](#combo-box)
 * [Image](#image)
 * [InputBox](#input-box)
-* [MultilineInpuxBox](#multi-input-box)
+* [MultilineInpuxBox](#multiline-input-box)
 * [Label](#label)
 * [OptionsBox](#options-box)
 * [ProgressBar](#progress-bar)
