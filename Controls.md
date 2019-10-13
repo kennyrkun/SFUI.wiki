@@ -3,6 +3,7 @@
 * [*Combobox](#combo-box)
 * [Image](#image)
 * [InputBox](#input-box)
+* [MultilineInpuxBox](#multi-input-box)
 * [Label](#label)
 * [OptionsBox](#options-box)
 * [ProgressBar](#progress-bar)
@@ -24,6 +25,9 @@ A control which displays an image.
 
 # Input Box
 A box for inputting and editing a single line of text.
+
+# Multiline Input Box
+A box for inputting and editing a multiple lines of text. Supports pasting strings from the clipboard.
 
 # Label
 A piece of descriptive text.
